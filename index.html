@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Play Zone - منصة الألعاب المتكاملة مع أحدث الألعاب والعروض الحصرية">
+    <title>Play Zone | منصة الألعاب المتكاملة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>Play<span class="accent">Zone</span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="active">الرئيسية</a>
+                <a href="#games">الألعاب</a>
+                <a href="#offers">العروض</a>
+                <a href="#add-game">إضافة لعبة</a>
+            </div>
+            <div class="nav-icons">
+                <i class="fas fa-search search-icon"></i>
+                <i class="fas fa-user user-icon"></i>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي (Hero) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="badge">🔥 خصم يصل إلى 70%</span>
+                <h1>عالم الألعاب <span class="gradient-text">اللامحدود</span></h1>
+                <p>أحدث الألعاب وأقوى العروض في مكان واحد. انضم إلى آلاف اللاعبين واستمتع بتجربة فريدة مع Play Zone.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="exploreBtn">استكشف الألعاب <i class="fas fa-arrow-left"></i></button>
+                    <button class="btn-secondary">عروض اليوم <i class="fas fa-tags"></i></button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>150+</h3>
+                    <p>لعبة مميزة</p>
+                </div>
+                <div class="stat">
+                    <h3>50K+</h3>
+                    <p>لاعب نشط</p>
+                </div>
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>دعم فني</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#0f0f0f" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- قسم العروض والخصومات المميزة -->
+    <section class="offers" id="offers">
+        <div class="container">
+            <div class="section-header">
+                <h2>🔥 عروض وخصومات <span class="highlight">حصرية</span></h2>
+                <p>أفضل العروض على أحدث الألعاب، بخصومات تصل إلى 70% لفترة محدودة</p>
+            </div>
+            <div class="offers-grid" id="offersGrid">
+                <!-- سيتم عرض العروض ديناميكياً عبر JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الألعاب الرئيسي -->
+    <section class="games-section" id="games">
+        <div class="container">
+            <div class="section-header">
+                <h2>🎮 جميع <span class="highlight">الألعاب</span></h2>
+                <p>اكتشف أحدث وأقوى الألعاب مع عروض مذهلة</p>
+            </div>
+            <div class="games-grid" id="gamesGrid">
+                <!-- سيتم عرض الألعاب ديناميكياً عبر JavaScript -->
+            </div>
+            <div class="games-actions">
+                <button class="btn-load-more" id="loadMoreBtn">
+                    <i class="fas fa-download"></i> تحميل المزيد من الألعاب
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم إضافة لعبة جديدة (إضافات مستمرة) -->
+    <section class="add-game-section" id="add-game">
+        <div class="container">
+            <div class="add-game-card">
+                <div class="add-game-header">
+                    <i class="fas fa-plus-circle"></i>
+                    <h3>إضافة لعبة جديدة <span class="badge-new">مستمر</span></h3>
+                    <p>أضف أحدث الألعاب إلى المنصة بشكل فوري</p>
+                </div>
+                <form id="addGameForm" class="add-game-form">
+                    <div class="form-group">
+                        <input type="text" id="gameName" placeholder="اسم اللعبة" required>
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="url" id="gameImage" placeholder="رابط الصورة (URL)" required>
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="number" id="gamePrice" placeholder="السعر الأصلي" required>
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" id="gameDiscount" placeholder="الخصم %" value="0">
+                            <i class="fas fa-percent"></i>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-plus"></i> إضافة اللعبة الآن
+                    </button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الموقع -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Play<span class="accent">Zone</span></span>
+                    </div>
+                    <p>منصتك الأولى للألعاب المتكاملة مع أحدث الإصدارات والعروض الحصرية.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#games">الألعاب</a></li>
+                        <li><a href="#offers">العروض</a></li>
+                        <li><a href="#add-game">إضافة لعبة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>النشرة البريدية</h4>
+                    <p>اشترك لتحصل على آخر العروض والألعاب</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="بريدك الإلكتروني">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Play Zone. جميع الحقوق محفوظة | تصميم احترافي لتجربة ألعاب فريدة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
